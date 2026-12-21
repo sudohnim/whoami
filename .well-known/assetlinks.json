@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sudohnim.dequeue",
+      "sha256_cert_fingerprints": [
+        "92:34:30:ED:DD:76:C9:81:70:4B:C7:7A:57:7B:54:55:2D:92:CD:63:2E:B6:CE:80:A8:74:EF:D9:1C:E0:6D:A7",
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+      ]
+    }
+  }
+]

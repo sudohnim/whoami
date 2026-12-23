@@ -139,9 +139,9 @@
     <a class="back" href="index.html">← Back</a>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 14, 2026 · Sudohnim</p>
+    <p class="meta">Last updated: December 23, 2026 · Sudohnim</p>
 
-    <p>Sudohnim ("we", "our", or "us") builds mobile apps. This Privacy Policy explains how we handle information across all of our products. We believe in collecting as little data as possible — only what's strictly necessary to deliver the app experience.</p>
+    <p>Sudohnim ("we", "our", or "us") builds mobile and desktop apps. This Privacy Policy explains how we handle information across all of our products. We believe in collecting as little data as possible — only what's strictly necessary to deliver the app experience.</p>
 
     <h2>1. Who This Covers</h2>
     <p>This policy applies to all apps published by Sudohnim, including:</p>
@@ -154,10 +154,13 @@
     <div class="app-block">
       <strong>enqueue</strong> - a private second brain for notes, links and files, on Mac, iPhone and Android, with optional end-to-end encrypted sync
     </div>
+    <div class="app-block">
+      <strong>Requeue</strong> - a clipboard manager for Mac that also copies text from the screen, with optional end-to-end encrypted sync (coming soon)
+    </div>
     <p>As we publish additional apps, they will be listed here and covered by this policy.</p>
 
     <h2>2. What We Collect</h2>
-    <p>How much we collect depends on the app. <strong>Stance Lab</strong> requires no account and collects no information that identifies you personally. <strong>dequeue</strong> requires you to sign in and syncs your data across devices, so it necessarily collects more — detailed below. <strong>enqueue</strong> works without an account. Signing in is only for its optional hosted sync (enqueue sync) and the AI included with it. The library it syncs is encrypted on your device so that we cannot read it; text you send to the included AI passes through our server on its way to the AI provider, as described in section 4.</p>
+    <p>How much we collect depends on the app. <strong>Stance Lab</strong> requires no account and collects no information that identifies you personally. <strong>dequeue</strong> requires you to sign in and syncs your data across devices, so it necessarily collects more — detailed below. <strong>enqueue</strong> works without an account. Signing in is only for its optional hosted sync (enqueue sync) and the AI included with it. The library it syncs is encrypted on your device so that we cannot read it; text you send to the included AI passes through our server on its way to the AI provider, as described in section 4. <strong>Requeue</strong> works without an account and keeps what you copy on your Mac. Signing in is only for its optional sync, which encrypts what you choose to sync on your Mac so that we cannot read it.</p>
     <p><strong>Across all apps:</strong></p>
     <ul>
       <li><strong>Anonymous user ID</strong> — a randomly generated identifier used to track purchase status via RevenueCat.</li>
@@ -193,6 +196,22 @@
       <li><strong>Turning it off</strong> - in enqueue on the Mac, Settings, Activity, switch off "Send error reports". Your phone follows your Mac.</li>
     </ul>
 
+    <p><strong>Requeue only (if you sign in for sync):</strong></p>
+    <ul>
+      <li><strong>Account identity</strong> - you sign in with Google or Apple. We receive and store your <strong>email address</strong> (with Apple, this may be a private relay address you choose) and your <strong>Google or Apple account identifier</strong>. We do not ask for your name or picture, and we never receive your password.</li>
+      <li><strong>Your Macs</strong> - a list of the Macs you add, each with its computer name and when it was added, so you can see and remove them.</li>
+      <li><strong>Encrypted copies</strong> - the groups you choose to sync, and the copies in them, are encrypted on your Mac before they are uploaded, with a key we never have. We can see only how many items there are, their sizes and when they change. We cannot read, search or recover what is inside.</li>
+    </ul>
+
+    <p><strong>Requeue usage and crash data (all Requeue users, unless you turn it off):</strong></p>
+    <ul>
+      <li><strong>Usage events</strong> - how often you use a part of the app, as numbers (for example how many times you opened it, pasted, searched or copied text from the screen), and actions such as making a group, signing in, adding a Mac or starting a plan. Each event also holds the app version, the macOS version and whether you have a trial or a plan.</li>
+      <li><strong>Error and crash reports</strong> - the kind of error, which part of the app it was, and for a crash where in the code it happened.</li>
+      <li><strong>A random install ID</strong> - each installation makes a random identifier so its events can be counted together. It is not linked to your Requeue account, your email or your name.</li>
+      <li><strong>What is never sent</strong> - nothing you copy, capture or search for, no group names, no names of the apps you copy from, and no location.</li>
+      <li><strong>Turning it off</strong> - switch off "Share usage and crash data" on the last page of the welcome guide, or "Share usage data" in Settings, at any time. Nothing is sent before you finish or close the guide.</li>
+    </ul>
+
     <h2>3. How We Use It</h2>
     <ul>
       <li>To verify and restore purchases across devices.</li>
@@ -202,8 +221,10 @@
       <li><strong>(enqueue)</strong> To authenticate your account, keep your devices linked, and pass your encrypted library between them.</li>
       <li><strong>(enqueue)</strong> To run the included AI for you, to apply the models and monthly limit of your plan, and to know whether you have enqueue Pro.</li>
       <li><strong>(enqueue)</strong> To find and fix errors in the app, from the error reports described above.</li>
+      <li><strong>(Requeue)</strong> To authenticate your account and pass your encrypted copies between your Macs.</li>
+      <li><strong>(Requeue)</strong> To understand which features are used and to find and fix errors, from the usage and crash data described above.</li>
     </ul>
-    <p>We do not use any data for advertising or profiling. Apart from the dequeue usage events above, we do not use any data for usage analytics, or for any purpose beyond delivering, improving and fixing our apps. We do not sell your data.</p>
+    <p>We do not use any data for advertising or profiling. Apart from the dequeue and Requeue usage events above, we do not use any data for usage analytics, or for any purpose beyond delivering, improving and fixing our apps. We do not sell your data.</p>
 
     <h2>4. App-Specific Notes</h2>
 
@@ -235,26 +256,37 @@
       <li><strong>Backups</strong> - backups go to a folder you pick (for example one synced by Proton Drive). They are encrypted with your library key before they leave your Mac.</li>
     </ul>
 
+    <h3>Requeue</h3>
+    <ul>
+      <li><strong>Local first</strong> - Requeue saves what you copy in a history on your Mac. If you do not turn on sync, nothing you copy reaches our servers. The history deletes old items on its own after the time you set.</li>
+      <li><strong>What it does not save</strong> - Requeue skips copies that a password manager or another app marks as private, and everything you copy in the apps you put on the ignore list. You can pause it at any time.</li>
+      <li><strong>Text from the screen</strong> - Requeue takes a picture only of the area you select, only when you ask. It reads the text and QR codes in it on your Mac. The picture is not sent anywhere.</li>
+      <li><strong>Permissions</strong> - macOS asks before Requeue can paste into other apps and before it can capture the screen. Both are optional and used only for those two features.</li>
+      <li><strong>End-to-end encryption</strong> - the key that opens your copies never reaches us. Signing in proves who you are; it does not give us, or anyone holding your account, the ability to read them. If you lose every Mac and your recovery key, nobody can recover the synced copies, including us.</li>
+      <li><strong>Adding and removing Macs</strong> - you add a Mac with a six-digit code from a Mac that is already in your account. When you remove a Mac, it stops syncing at once, and your other Macs move to a new key.</li>
+    </ul>
+
     <h2>5. Third-Party Services</h2>
     <p><strong>RevenueCat</strong> — we use RevenueCat to manage in-app purchases and entitlement status across all our apps. RevenueCat receives your anonymous user ID and purchase data. See <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat's Privacy Policy</a>.</p>
-    <p><strong>Google Sign-In</strong> (dequeue, enqueue) — used to authenticate your account. Governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
-    <p><strong>Sign in with Apple</strong> (dequeue, enqueue) - used to authenticate your account. Governed by <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</p>
-    <p><strong>Cloudflare R2</strong> (dequeue, enqueue) - for dequeue, stores the images you attach to tasks, in private storage; your devices load them through links that expire after an hour. For enqueue, stores the bytes of your encrypted library and your shared notes, which it cannot read.</p>
-    <p><strong>Railway</strong> (dequeue, enqueue) - hosts the dequeue server and its database, which hold your account, tasks and settings. It also hosts enqueue sync: an app server and a database that holds accounts and linked devices. It also stores your encrypted library, which it cannot read either.</p>
+    <p><strong>Google Sign-In</strong> (dequeue, enqueue, Requeue) — used to authenticate your account. Governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
+    <p><strong>Sign in with Apple</strong> (dequeue, enqueue, Requeue) - used to authenticate your account. Governed by <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</p>
+    <p><strong>Cloudflare R2</strong> (dequeue, enqueue, Requeue) - for dequeue, stores the images you attach to tasks, in private storage; your devices load them through links that expire after an hour. For enqueue, stores the bytes of your encrypted library and your shared notes, which it cannot read. For Requeue, stores your encrypted copies, which it cannot read, and backups of the sync database.</p>
+    <p><strong>Railway</strong> (dequeue, enqueue, Requeue) - hosts the dequeue server and its database, which hold your account, tasks and settings. It also hosts enqueue sync: an app server and a database that holds accounts and linked devices. It also stores your encrypted library, which it cannot read either. For Requeue sync, it hosts a server and a database that hold your account, the list of your Macs and the list of your encrypted items.</p>
     <p><strong>AI providers</strong> (enqueue) - if you bring your own key, your device talks to the provider you choose directly, and that provider's privacy policy applies. If you use the included AI, we pass the text a feature needs to <a href="https://openrouter.ai/privacy" target="_blank">OpenRouter</a>, which passes it to the company that runs the model you picked. Their policies apply to that text, and we route only to providers that do not store prompts or train on them.</p>
     <p><strong>RevenueCat and app stores for dequeue Pro</strong> - dequeue Pro is a monthly subscription sold through the Apple App Store and Google Play, managed with RevenueCat. For dequeue, the user ID RevenueCat receives is your dequeue account ID, a random identifier and not your email, so that a purchase reaches every device on your account. RevenueCat tells our server when Pro starts, renews or ends, and we attach that to your account.</p>
     <p><strong>RevenueCat and app stores for enqueue Pro</strong> - enqueue Pro is sold as a subscription through the Apple App Store and Google Play, managed with RevenueCat. For enqueue, the user ID RevenueCat receives is your enqueue sync account ID, a random identifier and not your email, so that a purchase on your phone reaches every device on your account. RevenueCat tells our server when Pro starts, renews or ends, and we attach that to your account.</p>
-    <p><strong>PostHog</strong> (dequeue, enqueue) - receives the dequeue usage events and error reports, and the enqueue error reports, described in section 2, in the United States, with IP addresses discarded. See <a href="https://posthog.com/privacy" target="_blank">PostHog's Privacy Policy</a>.</p>
+    <p><strong>RevenueCat and the App Store for Requeue Yearly</strong> - Requeue Yearly is a subscription sold through the Mac App Store, managed with RevenueCat. The user ID RevenueCat receives is a random identifier. It is not linked to your Requeue account, and our server does not receive your purchase.</p>
+    <p><strong>PostHog</strong> (dequeue, enqueue, Requeue) - receives the dequeue usage events and error reports, the enqueue error reports, and the Requeue usage and crash data, described in section 2, in the United States, with IP addresses discarded. See <a href="https://posthog.com/privacy" target="_blank">PostHog's Privacy Policy</a>.</p>
     <p><strong>Apple App Store / Google Play</strong> — purchases are processed by Apple or Google. Their privacy policies govern how payment and transaction data are handled.</p>
 
     <h2>6. Data Retention</h2>
-    <p><strong>Stance Lab:</strong> your anonymous user ID is stored on your device and persists until you delete the app; we maintain no independent user database. <strong>dequeue:</strong> your account identity and task data are retained until you delete your account, after which they are removed from our active systems. Images you attach are deleted within an hour after you remove them or delete their task. Completed tasks are deleted 7 days after you complete them, inbox tasks expire after the window you set, and deleted tasks are removed for good after 30 days. Usage events and error reports are kept in PostHog for as long as its plan keeps events (currently up to one year). <strong>enqueue:</strong> your account, device list, plan, monthly included-AI usage counts and encrypted library are kept until you delete your account; the text you send to the included AI is never kept. Unused linking codes expire after 30 minutes. A shared note is deleted when you stop sharing it or delete your account, and a link past its end date no longer opens. Error reports are kept in PostHog for as long as its plan keeps events (currently up to one year), and are not linked to your account. Deleting your account ends every device at once and removes your encrypted library from our servers. The copy on your own devices stays yours. RevenueCat, Apple, and Google retain purchase records per their own data retention policies.</p>
+    <p><strong>Stance Lab:</strong> your anonymous user ID is stored on your device and persists until you delete the app; we maintain no independent user database. <strong>dequeue:</strong> your account identity and task data are retained until you delete your account, after which they are removed from our active systems. Images you attach are deleted within an hour after you remove them or delete their task. Completed tasks are deleted 7 days after you complete them, inbox tasks expire after the window you set, and deleted tasks are removed for good after 30 days. Usage events and error reports are kept in PostHog for as long as its plan keeps events (currently up to one year). <strong>enqueue:</strong> your account, device list, plan, monthly included-AI usage counts and encrypted library are kept until you delete your account; the text you send to the included AI is never kept. Unused linking codes expire after 30 minutes. A shared note is deleted when you stop sharing it or delete your account, and a link past its end date no longer opens. Error reports are kept in PostHog for as long as its plan keeps events (currently up to one year), and are not linked to your account. Deleting your account ends every device at once and removes your encrypted library from our servers. The copy on your own devices stays yours. <strong>Requeue:</strong> your account, list of Macs and encrypted copies are kept until you delete them or your account. Database backups are overwritten after seven days. Usage and crash data is kept in PostHog for as long as its plan keeps events (currently up to one year), and is not linked to your account. The history on your Mac stays yours. RevenueCat, Apple, and Google retain purchase records per their own data retention policies.</p>
 
     <h2>7. Children's Privacy</h2>
     <p>Our apps are not directed at children under 13. We do not knowingly collect any personal information from children.</p>
 
     <h2>8. Your Rights</h2>
-    <p><strong>Stance Lab:</strong> we hold no identity-linked data — to reset your anonymous user ID, delete and reinstall the app. <strong>dequeue:</strong> you may delete your account and all associated task data from the app's settings. To get a copy of your data, email <a href="mailto:hello@sudohnim.com">hello@sudohnim.com</a>. <strong>enqueue:</strong> you may remove any device or delete your account from the app's settings, or by emailing the same address. You can switch off error reports at any time in Settings, Activity. Because we cannot read your library, we cannot export it for you; your devices already hold it in full. For data held by RevenueCat, Apple, or Google, contact those services directly.</p>
+    <p><strong>Stance Lab:</strong> we hold no identity-linked data — to reset your anonymous user ID, delete and reinstall the app. <strong>dequeue:</strong> you may delete your account and all associated task data from the app's settings. To get a copy of your data, email <a href="mailto:hello@sudohnim.com">hello@sudohnim.com</a>. <strong>enqueue:</strong> you may remove any device or delete your account from the app's settings, or by emailing the same address. You can switch off error reports at any time in Settings, Activity. Because we cannot read your library, we cannot export it for you; your devices already hold it in full. <strong>Requeue:</strong> you may remove any Mac or delete your account in Settings, Sync, or by emailing the same address, and switch off usage and crash data in Settings. See <a href="requeue-delete-account.html">how to delete your account</a>. For data held by RevenueCat, Apple, or Google, contact those services directly.</p>
 
     <h2>9. Changes to This Policy</h2>
     <p>We may update this policy as we ship new apps or change our data practices. The "last updated" date above will always reflect the most recent version. Continued use of our apps constitutes acceptance of the updated policy.</p>
